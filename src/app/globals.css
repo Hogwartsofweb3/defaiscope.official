@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/*
+ * DEFAI Scope — Official Brand Design System
+ * Extracted from DEFAI Scope visual identity (Royal Purple, Warm Cream, Soft Lavender & Gold)
+ */
+:root {
+  /* Dark Editorial Surfaces (Royal Purple) */
+  --ds-purple-canvas: #24134b;
+  --ds-purple-deep: #180b36;
+  --ds-purple-surface: #361f6e;
+  --ds-purple-elevated: #432885;
+  --ds-purple-border: rgba(201, 188, 230, 0.32);
+
+  /* Light Editorial Surfaces (Cream & Lavender) */
+  --ds-cream-canvas: #f5f0d8;
+  --ds-cream-card: #fbf8ec;
+  --ds-lavender-canvas: #ded1f3;
+  --ds-lavender-muted: #c9bce6;
+
+  /* Signature Accent (Gold / Goldenrod) */
+  --ds-gold: #e5bc46;
+  --ds-gold-soft: #f2d874;
+
+  /* Typography Ink */
+  --ds-ink-light: #fbf8ec;
+  --ds-ink-light-muted: #c9bce6;
+  --ds-ink-dark: #24134b;
+  --ds-ink-dark-muted: #4b3975;
+
+  /* Semantic Status Pills */
+  --ds-status-hit: #f28b82;
+  --ds-status-not-hit: #7ce39e;
+  --ds-status-positive-dark: #24a159;
+  --ds-status-open: #cfc4e8;
+
+  /* Backward-compatible aliases */
+  --ds-bg-primary: var(--ds-purple-canvas);
+  --ds-bg-surface: var(--ds-purple-surface);
+  --ds-bg-elevated: var(--ds-purple-elevated);
+  --ds-border: var(--ds-purple-border);
+  --ds-purple-primary: var(--ds-purple-surface);
+  --ds-purple-bright: var(--ds-lavender-muted);
+  --ds-cream-primary: var(--ds-ink-light);
+  --ds-cream-muted: var(--ds-lavender-muted);
+  --ds-cream-subtle: #a494c7;
+}
+
+@theme inline {
+  --color-ds-purple-canvas: var(--ds-purple-canvas);
+  --color-ds-purple-deep: var(--ds-purple-deep);
+  --color-ds-purple-surface: var(--ds-purple-surface);
+  --color-ds-purple-elevated: var(--ds-purple-elevated);
+  --color-ds-cream: var(--ds-cream-canvas);
+  --color-ds-cream-card: var(--ds-cream-card);
+  --color-ds-lavender: var(--ds-lavender-canvas);
+  --color-ds-lavender-muted: var(--ds-lavender-muted);
+  --color-ds-gold: var(--ds-gold);
+  --color-ds-gold-soft: var(--ds-gold-soft);
+  --color-ds-hit: var(--ds-status-hit);
+  --color-ds-not-hit: var(--ds-status-not-hit);
+  --color-ds-open: var(--ds-status-open);
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ds-purple-canvas);
+  color: var(--ds-ink-light);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Signature DEFAI Scope Dot-Grid Backgrounds */
+.bg-ds-dots-dark {
+  background-color: var(--ds-purple-canvas);
+  background-image: radial-gradient(rgba(201, 188, 230, 0.14) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.bg-ds-dots-cream {
+  background-color: var(--ds-cream-canvas);
+  background-image: radial-gradient(rgba(36, 19, 75, 0.1) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.bg-ds-dots-lavender {
+  background-color: var(--ds-lavender-canvas);
+  background-image: radial-gradient(rgba(36, 19, 75, 0.1) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Signature Editorial Card Treatments */
+.ds-card-dark {
+  background-color: var(--ds-purple-surface);
+  border: 1px solid var(--ds-purple-border);
+  box-shadow: 0 6px 0 var(--ds-purple-deep);
+}
+
+.ds-card-light {
+  background-color: var(--ds-cream-card);
+  color: var(--ds-ink-dark);
+  border: 1.5px solid var(--ds-ink-dark);
+  box-shadow: 3px 3px 0 var(--ds-ink-dark);
+}
